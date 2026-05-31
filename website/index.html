@@ -204,7 +204,7 @@
             <!-- Dynamic Cart Items injected here -->
             <div id="empty-cart-view" class="h-full flex flex-col items-center justify-center text-center">
                 <div class="w-24 h-24 rounded-full bg-cream dark:bg-neutral-800 flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-coffee-bean text-coffee text-3xl opacity-50"></i>
+                    <i class="fa-solid fa-mug-hot text-coffee text-3xl opacity-50"></i>
                 </div>
                 <h4 class="font-heading text-lg font-bold mb-1">Your bag is empty</h4>
                 <p class="text-sm text-gray-500 max-w-xs mb-6">Explore our crafted combinations of rich premium espresso & calm stone-ground matcha.</p>
@@ -442,7 +442,7 @@
                             "The Matcha Espresso Fusion is literally out of this world! The beautiful green gradient, the smooth rich coffee, the cozy smell of the shop. This place is an Instagrammer's dream, but with real high-tier drink quality."
                         </p>
                         <div class="flex items-center space-x-3 border-t border-gray-50 dark:border-neutral-800 pt-4">
-                            <img src=https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=400&q=80" alt="Haru Tanaka" class="w-10 h-10 rounded-full object-cover">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=400&q=80" alt="Haru Tanaka" class="w-10 h-10 rounded-full object-cover">
                             <div>
                                 <h5 class="text-sm font-bold">Haru Tanaka</h5>
                                 <p class="text-[11px] text-gray-400">Ceremonial Enthusiast</p>
@@ -722,7 +722,7 @@
 
                         <!-- Member 2 -->
                         <div class="bg-white dark:bg-neutral-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-neutral-800 text-center p-6">
-                            <img src="/Photo/photo_2026-04-19_21-24-15 copy.jpg" alt="Hon Vinea" class="w-32 h-32 rounded-full object-cover mx-auto mb-4 border-4 border-coffee-light dark:border-coffee-dark/20">
+                            <img src="/Photo/photo_2026-04-19_21-24-15 copy.jpg.jpg" alt="Hon Vinea" class="w-32 h-32 rounded-full object-cover mx-auto mb-4 border-4 border-coffee-light dark:border-coffee-dark/20">
                             <h4 class="font-heading text-2xl font-bold text-coffee dark:text-cream">Hon Vinea</h4>
                             <p class="text-xs text-coffee dark:text-cream font-semibold uppercase tracking-wider mb-2">Lead Roaster & Barista</p>
                             <p class="text-xs text-gray-500 leading-relaxed">Certified specialty coffee roaster focusing on sourcing organic, altitude-rich micro-lots. Sarah handles our daily custom espresso tuning.</p>
@@ -1401,7 +1401,7 @@
             temp.value = text;
             document.body.appendChild(temp);
             temp.select();
-            document.execCommand('copy');
+            navigator.clipboard.writeText();
             document.body.removeChild(temp);
 
             const btnText = document.getElementById('copy-btn-text');
